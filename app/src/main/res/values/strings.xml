@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tienda</string>
+    <string name="iniciar_sesion">Iniciar Sesión</string>
+    <string name="usuario">Usuario</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="crear_cuenta">Crear usuario</string>
+    <string name="no_tienes_cuenta">¿No tienes cuenta?</string>
+    <string name="registrarse">Registrarse</string>
+    <string name="confirmar_contrasena">Confirmar Contraseña</string>
+    <string name="volver_login">Volver a inicio de sesión</string>
+    <string name="mis_inventarios">Mis Inventarios</string>
+    <string name="sin_inventarios">No hay inventarios aún</string>
+    <string name="crear_inventario">Crear Inventario</string>
+    <string name="nombre_inventario">Nombre del inventario</string>
+    <string name="categoria">Categoría</string>
+    <string name="agregar_objeto">Agregar Objeto</string>
+    <string name="nombre_objeto">Nombre</string>
+    <string name="cantidad">Cantidad</string>
+    <string name="precio">Precio</string>
+    <string name="seleccionar_imagen">Seleccionar imagen</string>
+    <string name="confirmar_eliminar">¿Estás seguro de eliminar?</string>
+    <string name="si">Sí</string>
+    <string name="no">No</string>
+</resources>
